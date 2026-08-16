@@ -1,0 +1,11 @@
+run_id,run_index,monomer_pct,aggregate_pct,fragment_pct,integration_confidence,flag_reason
+run_028,28,87.71332729673661,12.286672703263386,0.0,0.8333333333333333,monomer purity below rolling control limit; aggregate % above rolling control limit; aggregate % exceeds 8.0% spec limit; low automated peak-integration confidence
+run_031,31,88.56201160533806,11.409123429030776,0.0288649656311567,1.0,aggregate % exceeds 8.0% spec limit
+run_065,65,89.79680329426789,10.00023110824098,0.2029655974911269,1.0,monomer purity below rolling control limit; aggregate % above rolling control limit; aggregate % exceeds 8.0% spec limit
+run_137,137,84.79364148111316,14.760088279234765,0.4462702396520956,1.0,monomer purity below rolling control limit; aggregate % above rolling control limit; aggregate % exceeds 8.0% spec limit
+run_138,138,89.34629605994475,9.484938213215454,1.1687657268397984,1.0,aggregate % exceeds 8.0% spec limit
+run_205,205,85.83153182063141,13.273823893039609,0.8946442863289793,1.0,monomer purity below rolling control limit; aggregate % above rolling control limit; aggregate % exceeds 8.0% spec limit
+run_222,222,86.43376597013177,13.400370954437571,0.1658630754306511,1.0,aggregate % exceeds 8.0% spec limit
+run_242,242,84.65204921368252,14.652806233778511,0.695144552538978,1.0,monomer purity below rolling control limit; aggregate % above rolling control limit; aggregate % exceeds 8.0% spec limit
+run_272,272,83.00760407616183,15.73601219360993,1.25638373022825,1.0,monomer purity below rolling control limit; aggregate % above rolling control limit; aggregate % exceeds 8.0% spec limit
+run_317,317,85.6156179302927,13.611565425253962,0.7728166444533413,1.0,monomer purity below rolling control limit; aggregate % above rolling control limit; aggregate % exceeds 8.0% spec limit
